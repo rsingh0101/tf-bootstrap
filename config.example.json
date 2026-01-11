@@ -1,0 +1,48 @@
+{
+  "projectName": "my-terraform-project",
+  "projectID": "my-terraform-project-id",
+  "provider": "gcp",
+  "moduleType": "compute",
+  "outputDir": "./output",
+  "storage": true,
+  "storageName": "my-storage-bucket",
+  "storageLocation": "US-CENTRAL1",
+  "storageVersioning": true,
+  "network": true,
+  "networkName": "my-vpc-network",
+  "region": "us-central1",
+  "zone": "us-central1-a",
+  "terraformVersion": ">= 1.3",
+  "providerVersion": ">= 5.41, < 8",
+  "backendType": "gcs",
+  "backendBucket": "my-terraform-state-bucket",
+  "backendPrefix": "terraform/state",
+  "backendRegion": "us-central1",
+  "enableCompute": true,
+  "enableDatabase": false,
+  "enableMonitoring": true,
+  "enableIAM": true,
+  "enableSecurity": true,
+  "enableGKE": false,
+  "labels": {
+    "environment": "production",
+    "team": "platform",
+    "project": "infrastructure"
+  },
+  "tags": [
+    "production",
+    "critical",
+    "managed-by-terraform"
+  ],
+  "billingAccount": "012345-678901-234567",
+  "organizationID": "123456789012",
+  "folderID": "987654321098",
+  "activateAPIs": [
+    "compute.googleapis.com",
+    "storage.googleapis.com",
+    "container.googleapis.com",
+    "monitoring.googleapis.com"
+  ]
+}
+
+

@@ -1,0 +1,69 @@
+# Example Terraform Bootstrap Configuration File
+# This file demonstrates all available configuration options
+# Usage: tf-bootstrap init --config-file config.example.yaml
+
+# Basic project information
+projectName: my-terraform-project
+projectID: my-terraform-project-id  # Optional, defaults to projectName
+provider: gcp  # Cloud provider: gcp, aws, azure
+moduleType: compute  # Optional: compute, gke, network, etc.
+
+# Output configuration
+outputDir: ./output  # Optional, defaults to projectName
+customTemplateDir: ""  # Optional, custom template directory path
+
+# Storage configuration
+storage: true
+storageName: my-storage-bucket
+storageLocation: US-CENTRAL1
+storageVersioning: true
+
+# Network configuration
+network: true
+networkName: my-vpc-network
+region: us-central1
+zone: us-central1-a
+
+# Terraform version constraints
+terraformVersion: ">= 1.3"
+providerVersion: ">= 5.41, < 8"
+
+# Backend configuration for Terraform state
+backendType: gcs  # gcs, s3, azurerm, local
+backendBucket: my-terraform-state-bucket
+backendPrefix: terraform/state
+backendRegion: us-central1
+
+# Module enablement flags
+enableCompute: true
+enableDatabase: false
+enableMonitoring: true
+enableIAM: true
+enableSecurity: true
+enableGKE: false
+
+# Labels (key-value pairs)
+labels:
+  environment: production
+  team: platform
+  project: infrastructure
+
+# Tags (array of strings)
+tags:
+  - production
+  - critical
+  - managed-by-terraform
+
+# GCP-specific configuration
+billingAccount: "012345-678901-234567"
+organizationID: "123456789012"
+folderID: "987654321098"
+
+# APIs to activate (comma-separated or array)
+activateAPIs:
+  - compute.googleapis.com
+  - storage.googleapis.com
+  - container.googleapis.com
+  - monitoring.googleapis.com
+
+
