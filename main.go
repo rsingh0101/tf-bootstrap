@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package main
 
 import "os"
@@ -20,4 +21,16 @@ func main() {
 		println("Run with --help to see available options.")
 	}
 
+=======
+/*
+Copyright © 2025 NAME HERE <EMAIL ADDRESS>
+
+*/
+package main
+
+import "github.com/rsingh0101/tf-bootstrap/cmd"
+
+func main() {
+	cmd.Execute()
+>>>>>>> development
 }
